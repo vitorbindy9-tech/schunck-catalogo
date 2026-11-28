@@ -1,28 +1,33 @@
 # Verificação do catálogo
 
-Última verificação: 2026-11-27 18:13 UTC
+Última verificação: 2026-11-28 16:55 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 288 |
-| Publicados, mas falhando (em observação) | 10 |
-| Retirados após 3 dias seguidos de falha | 87 |
+| Publicados no catálogo | 290 |
+| Publicados, mas falhando (em observação) | 15 |
+| Retirados após 3 dias seguidos de falha | 85 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Fronteira | HTTP 404 | 12 |
-| Blitstv | HTTP 403 | 15 |
-| Box Kids TV | conexão recusada | 2 |
-| Canal Sete | sem resposta (tempo esgotado) | 4 |
-| Cultura Para | sem resposta (tempo esgotado) | 15 |
-| Futura | conexão recusada | 2 |
-| SBT Interior | lista HLS sem segmentos | 1 |
-| TV Litoral RN | HTTP 404 | 1 |
-| TV Natal | sem resposta (tempo esgotado) | 12 |
-| TV Pantanal MS | HTTP 404 | 1 |
+| TV Fronteira | HTTP 404 | 13 |
+| Blitstv | HTTP 403 | 16 |
+| Box Kids TV | conexão recusada | 3 |
+| Canal Sete | sem resposta (tempo esgotado) | 5 |
+| Cultura Para | sem resposta (tempo esgotado) | 16 |
+| Futura | conexão recusada | 3 |
+| Nova Era TV | HTTP 404 | 1 |
+| RBATV | lista HLS sem segmentos | 1 |
+| TV Litoral RN | HTTP 404 | 2 |
+| TV Natal | sem resposta (tempo esgotado) | 13 |
+| TV Pantanal MS | HTTP 404 | 2 |
+| TV Sul Bahia | HTTP 404 | 1 |
+| TV Vicosa | HTTP 404 | 1 |
+| Anime Channel TV | HTTP 404 | 1 |
+| TV Clássicos | HTTP 404 | 1 |
 
 ## Retirados do catálogo
 
@@ -107,11 +112,9 @@
 | GloboNews | HTTP 403 | nunca |
 | Santa Cecilia TV | sem resposta (tempo esgotado) | nunca |
 | TV Globo São Paulo | HTTP 403 | nunca |
-| Aratu On | lista HLS sem segmentos | 2026-11-22 16:19 UTC |
 | EUTV | HTTP 403 | nunca |
 | Fora Tedio TV | HTTP 404 | nunca |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
-| TV Brasil Oeste | HTTP 403 | 2026-11-23 20:17 UTC |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
 | Pluto TV Karaoke por Stingray | HTTP 404 | nunca |
 | Rede Globo | HTTP 403 | nunca |
