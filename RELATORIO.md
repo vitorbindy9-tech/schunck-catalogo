@@ -1,104 +1,102 @@
 # Verificação do catálogo
 
-Última verificação: 2026-11-28 16:55 UTC
+Última verificação: 2026-11-29 16:57 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
 | Publicados no catálogo | 290 |
-| Publicados, mas falhando (em observação) | 15 |
+| Publicados, mas falhando (em observação) | 13 |
 | Retirados após 3 dias seguidos de falha | 85 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Fronteira | HTTP 404 | 13 |
-| Blitstv | HTTP 403 | 16 |
-| Box Kids TV | conexão recusada | 3 |
-| Canal Sete | sem resposta (tempo esgotado) | 5 |
-| Cultura Para | sem resposta (tempo esgotado) | 16 |
-| Futura | conexão recusada | 3 |
-| Nova Era TV | HTTP 404 | 1 |
-| RBATV | lista HLS sem segmentos | 1 |
-| TV Litoral RN | HTTP 404 | 2 |
-| TV Natal | sem resposta (tempo esgotado) | 13 |
-| TV Pantanal MS | HTTP 404 | 2 |
-| TV Sul Bahia | HTTP 404 | 1 |
-| TV Vicosa | HTTP 404 | 1 |
-| Anime Channel TV | HTTP 404 | 1 |
-| TV Clássicos | HTTP 404 | 1 |
+| TV Fronteira | HTTP 404 | 14 |
+| Blitstv | HTTP 403 | 17 |
+| Box Kids TV | conexão recusada | 4 |
+| Canal Sete | sem resposta (tempo esgotado) | 6 |
+| Cultura Para | sem resposta (tempo esgotado) | 17 |
+| Futura | conexão recusada | 4 |
+| TV Brasil Oeste | HTTP 403 | 1 |
+| TV Natal | sem resposta (tempo esgotado) | 14 |
+| TV Pantanal MS | HTTP 404 | 3 |
+| TV Sul Bahia | HTTP 404 | 2 |
+| TV Vicosa | HTTP 404 | 2 |
+| Anime Channel TV | HTTP 404 | 2 |
+| TV Clássicos | HTTP 404 | 2 |
 
 ## Retirados do catálogo
 
 | Canal | Motivo | Último sinal |
 | --- | --- | --- |
-| Premiere Clubes | HTTP 403 | nunca |
-| SporTV | HTTP 403 | nunca |
-| SporTV 2 | HTTP 403 | nunca |
-| SporTV 3 | HTTP 403 | nunca |
-| Canal OFF | HTTP 403 | nunca |
-| ESPN | HTTP 403 | nunca |
-| ESPN 2 | HTTP 403 | nunca |
-| ESPN 3 | HTTP 403 | nunca |
-| ESPN 4 | HTTP 403 | nunca |
-| ESPN 5 | HTTP 403 | nunca |
-| ESPN 6 | HTTP 403 | nunca |
+| Premiere Clubes | endereço não existe mais (DNS) | nunca |
+| SporTV | endereço não existe mais (DNS) | nunca |
+| SporTV 2 | endereço não existe mais (DNS) | nunca |
+| SporTV 3 | endereço não existe mais (DNS) | nunca |
+| Canal OFF | endereço não existe mais (DNS) | nunca |
+| ESPN | endereço não existe mais (DNS) | nunca |
+| ESPN 2 | endereço não existe mais (DNS) | nunca |
+| ESPN 3 | endereço não existe mais (DNS) | nunca |
+| ESPN 4 | endereço não existe mais (DNS) | nunca |
+| ESPN 5 | endereço não existe mais (DNS) | nunca |
+| ESPN 6 | endereço não existe mais (DNS) | nunca |
 | X Sports | HTTP 403 | nunca |
-| N SPORTS | HTTP 403 | nunca |
-| Canal GOAT (Jogo 1) | HTTP 403 | nunca |
-| Combate | HTTP 403 | nunca |
-| Disney+ 06 | HTTP 403 | nunca |
-| Disney+ 08 | HTTP 403 | nunca |
-| SportyNet | HTTP 403 | nunca |
+| N SPORTS | endereço não existe mais (DNS) | nunca |
+| Canal GOAT (Jogo 1) | endereço não existe mais (DNS) | nunca |
+| Combate | endereço não existe mais (DNS) | nunca |
+| Disney+ 06 | endereço não existe mais (DNS) | nunca |
+| Disney+ 08 | endereço não existe mais (DNS) | nunca |
+| SportyNet | endereço não existe mais (DNS) | nunca |
 | AMC | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
-| AMC Séries | HTTP 403 | nunca |
-| Cinemax | HTTP 403 | nunca |
+| AMC Séries | endereço não existe mais (DNS) | nunca |
+| Cinemax | endereço não existe mais (DNS) | nunca |
 | Globoplay Novelas | HTTP 403 | nunca |
-| HBO | HTTP 403 | nunca |
+| HBO | endereço não existe mais (DNS) | nunca |
 | HBO2 | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
-| HBO Family | HTTP 403 | nunca |
-| HBO Mundi | HTTP 403 | nunca |
-| HBO Plus | HTTP 403 | nunca |
-| HBO Pop | HTTP 403 | nunca |
-| HBO Signature | HTTP 403 | nunca |
-| HBO Xtreme | HTTP 403 | nunca |
-| Megapix | HTTP 403 | nunca |
-| Space | HTTP 403 | nunca |
-| Studio Universal | HTTP 403 | nunca |
-| Telecine Action | HTTP 403 | nunca |
-| Telecine Cult | HTTP 403 | nunca |
-| Telecine Fun | HTTP 403 | nunca |
-| Telecine Pipoca | HTTP 403 | nunca |
-| Telecine Premium | HTTP 403 | nunca |
-| Telecine Touch | HTTP 403 | nunca |
-| TNT | HTTP 403 | nunca |
-| TNT Novelas | HTTP 403 | nunca |
-| TNT Séries | HTTP 403 | nunca |
-| Universal TV | HTTP 403 | nunca |
-| USA Network | HTTP 403 | nunca |
-| Warner | HTTP 403 | nunca |
-| A&E | HTTP 403 | nunca |
+| HBO Family | endereço não existe mais (DNS) | nunca |
+| HBO Mundi | endereço não existe mais (DNS) | nunca |
+| HBO Plus | endereço não existe mais (DNS) | nunca |
+| HBO Pop | endereço não existe mais (DNS) | nunca |
+| HBO Signature | endereço não existe mais (DNS) | nunca |
+| HBO Xtreme | endereço não existe mais (DNS) | nunca |
+| Megapix | endereço não existe mais (DNS) | nunca |
+| Space | endereço não existe mais (DNS) | nunca |
+| Studio Universal | endereço não existe mais (DNS) | nunca |
+| Telecine Action | endereço não existe mais (DNS) | nunca |
+| Telecine Cult | endereço não existe mais (DNS) | nunca |
+| Telecine Fun | endereço não existe mais (DNS) | nunca |
+| Telecine Pipoca | endereço não existe mais (DNS) | nunca |
+| Telecine Premium | endereço não existe mais (DNS) | nunca |
+| Telecine Touch | endereço não existe mais (DNS) | nunca |
+| TNT | endereço não existe mais (DNS) | nunca |
+| TNT Novelas | endereço não existe mais (DNS) | nunca |
+| TNT Séries | endereço não existe mais (DNS) | nunca |
+| Universal TV | endereço não existe mais (DNS) | nunca |
+| USA Network | endereço não existe mais (DNS) | nunca |
+| Warner | endereço não existe mais (DNS) | nunca |
+| A&E | endereço não existe mais (DNS) | nunca |
 | Curta | HTTP 403 | nunca |
-| Discovery Channel | HTTP 403 | nunca |
-| Discovery Home & Health | HTTP 403 | nunca |
-| Discovery ID | HTTP 403 | nunca |
-| Discovery Science | HTTP 403 | nunca |
-| Discovery Theater | HTTP 403 | nunca |
-| Discovery Turbo | HTTP 403 | nunca |
-| Discovery World | HTTP 403 | nunca |
-| History 2 | HTTP 403 | nunca |
-| Cartoon Network | HTTP 403 | nunca |
+| Discovery Channel | endereço não existe mais (DNS) | nunca |
+| Discovery Home & Health | endereço não existe mais (DNS) | nunca |
+| Discovery ID | endereço não existe mais (DNS) | nunca |
+| Discovery Science | endereço não existe mais (DNS) | nunca |
+| Discovery Theater | endereço não existe mais (DNS) | nunca |
+| Discovery Turbo | endereço não existe mais (DNS) | nunca |
+| Discovery World | endereço não existe mais (DNS) | nunca |
+| History 2 | endereço não existe mais (DNS) | nunca |
+| Cartoon Network | endereço não existe mais (DNS) | nunca |
 | Cartoonito | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
-| Discovery Kids | HTTP 403 | nunca |
-| Gloob | HTTP 403 | nunca |
-| Gloobinho | HTTP 403 | nunca |
-| Adult Swim | HTTP 403 | nunca |
+| Discovery Kids | endereço não existe mais (DNS) | nunca |
+| Gloob | endereço não existe mais (DNS) | nunca |
+| Gloobinho | endereço não existe mais (DNS) | nunca |
+| Adult Swim | endereço não existe mais (DNS) | nunca |
 | BIS | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
-| Food Network | HTTP 403 | nunca |
-| GNT | HTTP 403 | nunca |
+| Food Network | endereço não existe mais (DNS) | nunca |
+| GNT | endereço não existe mais (DNS) | nunca |
 | HGTV | HTTP 403 | nunca |
-| Multishow | HTTP 403 | nunca |
+| Multishow | endereço não existe mais (DNS) | nunca |
 | TLC | HTTP 403 | nunca |
 | 24H Chaves | HTTP 403 | nunca |
 | 24H Dragon Ball Z | HTTP 403 | nunca |
@@ -109,7 +107,7 @@
 | A Fazenda 18 1 | HTTP 403 | nunca |
 | A Fazenda 18 2 | HTTP 403 | nunca |
 | A Fazenda 18 5 | HTTP 403 | nunca |
-| GloboNews | HTTP 403 | nunca |
+| GloboNews | endereço não existe mais (DNS) | nunca |
 | Santa Cecilia TV | sem resposta (tempo esgotado) | nunca |
 | TV Globo São Paulo | HTTP 403 | nunca |
 | EUTV | HTTP 403 | nunca |
