@@ -1,31 +1,30 @@
 # Verificação do catálogo
 
-Última verificação: 2026-11-29 16:57 UTC
+Última verificação: 2026-11-30 21:28 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 290 |
-| Publicados, mas falhando (em observação) | 13 |
-| Retirados após 3 dias seguidos de falha | 85 |
+| Publicados no catálogo | 288 |
+| Publicados, mas falhando (em observação) | 12 |
+| Retirados após 3 dias seguidos de falha | 87 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Fronteira | HTTP 404 | 14 |
-| Blitstv | HTTP 403 | 17 |
-| Box Kids TV | conexão recusada | 4 |
-| Canal Sete | sem resposta (tempo esgotado) | 6 |
-| Cultura Para | sem resposta (tempo esgotado) | 17 |
-| Futura | conexão recusada | 4 |
-| TV Brasil Oeste | HTTP 403 | 1 |
-| TV Natal | sem resposta (tempo esgotado) | 14 |
-| TV Pantanal MS | HTTP 404 | 3 |
-| TV Sul Bahia | HTTP 404 | 2 |
-| TV Vicosa | HTTP 404 | 2 |
-| Anime Channel TV | HTTP 404 | 2 |
-| TV Clássicos | HTTP 404 | 2 |
+| TV Fronteira | HTTP 404 | 15 |
+| Araruna TV | HTTP 404 | 1 |
+| Blitstv | HTTP 403 | 18 |
+| Box Kids TV | conexão recusada | 5 |
+| Cultura Para | sem resposta (tempo esgotado) | 18 |
+| Futura | conexão recusada | 5 |
+| Primer TV | HTTP 404 | 1 |
+| TV Bahia | sem resposta (tempo esgotado) | 1 |
+| TV Brasil Oeste | HTTP 403 | 2 |
+| TV Natal | sem resposta (tempo esgotado) | 15 |
+| TV Pantanal MS | HTTP 404 | 4 |
+| TV Vicosa | HTTP 403 | 3 |
 
 ## Retirados do catálogo
 
@@ -116,3 +115,5 @@
 | TV Destak | sem resposta (tempo esgotado) | nunca |
 | Pluto TV Karaoke por Stingray | HTTP 404 | nunca |
 | Rede Globo | HTTP 403 | nunca |
+| Anime Channel TV | HTTP 404 | 2026-11-27 18:13 UTC |
+| TV Clássicos | HTTP 404 | 2026-11-27 18:13 UTC |
