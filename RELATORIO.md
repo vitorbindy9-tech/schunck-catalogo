@@ -1,30 +1,29 @@
 # Verificação do catálogo
 
-Última verificação: 2026-11-30 21:28 UTC
+Última verificação: 2026-12-02 05:50 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
 | Publicados no catálogo | 288 |
-| Publicados, mas falhando (em observação) | 12 |
+| Publicados, mas falhando (em observação) | 11 |
 | Retirados após 3 dias seguidos de falha | 87 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Fronteira | HTTP 404 | 15 |
-| Araruna TV | HTTP 404 | 1 |
-| Blitstv | HTTP 403 | 18 |
-| Box Kids TV | conexão recusada | 5 |
-| Cultura Para | sem resposta (tempo esgotado) | 18 |
-| Futura | conexão recusada | 5 |
-| Primer TV | HTTP 404 | 1 |
-| TV Bahia | sem resposta (tempo esgotado) | 1 |
-| TV Brasil Oeste | HTTP 403 | 2 |
-| TV Natal | sem resposta (tempo esgotado) | 15 |
-| TV Pantanal MS | HTTP 404 | 4 |
-| TV Vicosa | HTTP 403 | 3 |
+| TV Fronteira | HTTP 404 | 16 |
+| Blitstv | HTTP 403 | 19 |
+| Box Kids TV | conexão recusada | 6 |
+| Canal 25 Jundiai | HTTP 404 | 1 |
+| Cultura Fast | sem resposta (tempo esgotado) | 1 |
+| Cultura Para | sem resposta (tempo esgotado) | 19 |
+| Futura | conexão recusada | 6 |
+| TV Bahia | lista HLS vazia | 2 |
+| TV Natal | sem resposta (tempo esgotado) | 16 |
+| TV Pantanal MS | HTTP 404 | 5 |
+| TV Terceiro Anjo | HTTP 404 | 1 |
 
 ## Retirados do catálogo
 
