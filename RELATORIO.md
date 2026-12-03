@@ -1,29 +1,30 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-02 05:50 UTC
+Última verificação: 2026-12-03 10:18 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 288 |
-| Publicados, mas falhando (em observação) | 11 |
-| Retirados após 3 dias seguidos de falha | 87 |
+| Publicados no catálogo | 287 |
+| Publicados, mas falhando (em observação) | 12 |
+| Retirados após 3 dias seguidos de falha | 88 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Fronteira | HTTP 404 | 16 |
-| Blitstv | HTTP 403 | 19 |
-| Box Kids TV | conexão recusada | 6 |
-| Canal 25 Jundiai | HTTP 404 | 1 |
-| Cultura Fast | sem resposta (tempo esgotado) | 1 |
-| Cultura Para | sem resposta (tempo esgotado) | 19 |
-| Futura | conexão recusada | 6 |
-| TV Bahia | lista HLS vazia | 2 |
-| TV Natal | sem resposta (tempo esgotado) | 16 |
-| TV Pantanal MS | HTTP 404 | 5 |
-| TV Terceiro Anjo | HTTP 404 | 1 |
+| Fish TV | HTTP 404 | 1 |
+| TV Fronteira | HTTP 404 | 17 |
+| Blitstv | HTTP 403 | 20 |
+| Box Kids TV | conexão recusada | 7 |
+| Cultura Para | sem resposta (tempo esgotado) | 20 |
+| Futura | conexão recusada | 7 |
+| Plena TV | HTTP 404 | 1 |
+| TV Litoral RN | HTTP 404 | 1 |
+| TV Natal | sem resposta (tempo esgotado) | 17 |
+| TV Pantanal MS | HTTP 404 | 6 |
+| TV Show Fortaleza | HTTP 404 | 1 |
+| Sony One Classics | endereço não existe mais (DNS) | 1 |
 
 ## Retirados do catálogo
 
@@ -110,6 +111,7 @@
 | TV Globo São Paulo | HTTP 403 | nunca |
 | EUTV | HTTP 403 | nunca |
 | Fora Tedio TV | HTTP 404 | nunca |
+| TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
 | Pluto TV Karaoke por Stingray | HTTP 404 | nunca |
