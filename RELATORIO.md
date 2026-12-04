@@ -1,30 +1,33 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-03 10:18 UTC
+Última verificação: 2026-12-04 17:02 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
 | Publicados no catálogo | 287 |
-| Publicados, mas falhando (em observação) | 12 |
+| Publicados, mas falhando (em observação) | 15 |
 | Retirados após 3 dias seguidos de falha | 88 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| Fish TV | HTTP 404 | 1 |
-| TV Fronteira | HTTP 404 | 17 |
-| Blitstv | HTTP 403 | 20 |
-| Box Kids TV | conexão recusada | 7 |
-| Cultura Para | sem resposta (tempo esgotado) | 20 |
-| Futura | conexão recusada | 7 |
-| Plena TV | HTTP 404 | 1 |
-| TV Litoral RN | HTTP 404 | 1 |
-| TV Natal | sem resposta (tempo esgotado) | 17 |
-| TV Pantanal MS | HTTP 404 | 6 |
-| TV Show Fortaleza | HTTP 404 | 1 |
-| Sony One Classics | endereço não existe mais (DNS) | 1 |
+| BAND SPORTS HD | endereço não existe mais (DNS) | 20 |
+| Fish TV | HTTP 404 | 2 |
+| Arte 1 | HTTP 404 | 1 |
+| TV Fronteira | HTTP 404 | 18 |
+| Blitstv | HTTP 403 | 21 |
+| Box Kids TV | conexão recusada | 8 |
+| Cultura Para | sem resposta (tempo esgotado) | 21 |
+| Futura | conexão recusada | 8 |
+| Rede TV! Mais | HTTP 403 | 1 |
+| Retro Cartoon | HTTP 404 | 1 |
+| TV Brasil Oeste | HTTP 403 | 1 |
+| TV Natal | sem resposta (tempo esgotado) | 18 |
+| TV Pantanal MS | HTTP 404 | 7 |
+| UMA TV | HTTP 404 | 1 |
+| Sony One Classics | endereço não existe mais (DNS) | 2 |
 
 ## Retirados do catálogo
 
