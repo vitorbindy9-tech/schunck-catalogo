@@ -1,33 +1,32 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-04 17:02 UTC
+Última verificação: 2026-12-05 17:15 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 287 |
-| Publicados, mas falhando (em observação) | 15 |
-| Retirados após 3 dias seguidos de falha | 88 |
+| Publicados no catálogo | 286 |
+| Publicados, mas falhando (em observação) | 14 |
+| Retirados após 3 dias seguidos de falha | 89 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| BAND SPORTS HD | endereço não existe mais (DNS) | 20 |
-| Fish TV | HTTP 404 | 2 |
-| Arte 1 | HTTP 404 | 1 |
-| TV Fronteira | HTTP 404 | 18 |
-| Blitstv | HTTP 403 | 21 |
-| Box Kids TV | conexão recusada | 8 |
-| Cultura Para | sem resposta (tempo esgotado) | 21 |
-| Futura | conexão recusada | 8 |
-| Rede TV! Mais | HTTP 403 | 1 |
-| Retro Cartoon | HTTP 404 | 1 |
-| TV Brasil Oeste | HTTP 403 | 1 |
-| TV Natal | sem resposta (tempo esgotado) | 18 |
-| TV Pantanal MS | HTTP 404 | 7 |
-| UMA TV | HTTP 404 | 1 |
-| Sony One Classics | endereço não existe mais (DNS) | 2 |
+| TV Fronteira | HTTP 404 | 19 |
+| Blitstv | HTTP 403 | 22 |
+| Box Kids TV | conexão recusada | 9 |
+| Cultura Para | sem resposta (tempo esgotado) | 22 |
+| Futura | conexão recusada | 9 |
+| Rede TV! Mais | HTTP 403 | 2 |
+| Retro Cartoon | HTTP 404 | 2 |
+| TV Arapuan | HTTP 404 | 1 |
+| TV Brasil Oeste | HTTP 403 | 2 |
+| TV Metropole | sem resposta (tempo esgotado) | 1 |
+| TV Natal | sem resposta (tempo esgotado) | 19 |
+| TV Pantanal MS | HTTP 404 | 8 |
+| TV Sim Cachoeiro | HTTP 404 | 1 |
+| TV Sul Bahia | HTTP 404 | 1 |
 
 ## Retirados do catálogo
 
@@ -114,10 +113,11 @@
 | TV Globo São Paulo | HTTP 403 | nunca |
 | EUTV | HTTP 403 | nunca |
 | Fora Tedio TV | HTTP 404 | nunca |
-| TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
+| TV Bahia | sem resposta (tempo esgotado) | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
 | Pluto TV Karaoke por Stingray | HTTP 404 | nunca |
 | Rede Globo | HTTP 403 | nunca |
 | Anime Channel TV | HTTP 404 | 2026-11-27 18:13 UTC |
+| Sony One Classics | endereço não existe mais (DNS) | 2026-12-02 05:50 UTC |
 | TV Clássicos | HTTP 404 | 2026-11-27 18:13 UTC |
