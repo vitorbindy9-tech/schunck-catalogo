@@ -1,32 +1,33 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-05 17:15 UTC
+Última verificação: 2026-12-06 17:12 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 286 |
-| Publicados, mas falhando (em observação) | 14 |
-| Retirados após 3 dias seguidos de falha | 89 |
+| Publicados no catálogo | 285 |
+| Publicados, mas falhando (em observação) | 15 |
+| Retirados após 3 dias seguidos de falha | 90 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Fronteira | HTTP 404 | 19 |
-| Blitstv | HTTP 403 | 22 |
-| Box Kids TV | conexão recusada | 9 |
-| Cultura Para | sem resposta (tempo esgotado) | 22 |
-| Futura | conexão recusada | 9 |
-| Rede TV! Mais | HTTP 403 | 2 |
-| Retro Cartoon | HTTP 404 | 2 |
-| TV Arapuan | HTTP 404 | 1 |
-| TV Brasil Oeste | HTTP 403 | 2 |
-| TV Metropole | sem resposta (tempo esgotado) | 1 |
-| TV Natal | sem resposta (tempo esgotado) | 19 |
-| TV Pantanal MS | HTTP 404 | 8 |
-| TV Sim Cachoeiro | HTTP 404 | 1 |
-| TV Sul Bahia | HTTP 404 | 1 |
+| BAND SPORTS HD | endereço não existe mais (DNS) | 22 |
+| Fish TV | HTTP 404 | 1 |
+| Arte 1 | HTTP 404 | 1 |
+| TV Fronteira | HTTP 404 | 20 |
+| Blitstv | HTTP 403 | 23 |
+| Box Kids TV | conexão recusada | 10 |
+| Cultura Para | sem resposta (tempo esgotado) | 23 |
+| Futura | conexão recusada | 10 |
+| Rede TV! Mais | HTTP 403 | 3 |
+| Retro Cartoon | HTTP 404 | 3 |
+| TV Arapuan | HTTP 404 | 2 |
+| TV Natal | sem resposta (tempo esgotado) | 20 |
+| TV Pantanal MS | HTTP 404 | 9 |
+| TV Sim Cachoeiro | HTTP 404 | 2 |
+| TV Sul Bahia | HTTP 404 | 2 |
 
 ## Retirados do catálogo
 
@@ -113,8 +114,9 @@
 | TV Globo São Paulo | HTTP 403 | nunca |
 | EUTV | HTTP 403 | nunca |
 | Fora Tedio TV | HTTP 404 | nunca |
-| TV Bahia | sem resposta (tempo esgotado) | 2026-11-29 16:57 UTC |
+| TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
+| TV Brasil Oeste | HTTP 403 | 2026-12-03 10:18 UTC |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
 | Pluto TV Karaoke por Stingray | HTTP 404 | nunca |
 | Rede Globo | HTTP 403 | nunca |
