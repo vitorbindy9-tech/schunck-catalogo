@@ -1,33 +1,29 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-06 17:12 UTC
+Última verificação: 2026-12-07 21:56 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 285 |
-| Publicados, mas falhando (em observação) | 15 |
-| Retirados após 3 dias seguidos de falha | 90 |
+| Publicados no catálogo | 286 |
+| Publicados, mas falhando (em observação) | 11 |
+| Retirados após 3 dias seguidos de falha | 89 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| BAND SPORTS HD | endereço não existe mais (DNS) | 22 |
-| Fish TV | HTTP 404 | 1 |
-| Arte 1 | HTTP 404 | 1 |
-| TV Fronteira | HTTP 404 | 20 |
-| Blitstv | HTTP 403 | 23 |
-| Box Kids TV | conexão recusada | 10 |
-| Cultura Para | sem resposta (tempo esgotado) | 23 |
-| Futura | conexão recusada | 10 |
-| Rede TV! Mais | HTTP 403 | 3 |
-| Retro Cartoon | HTTP 404 | 3 |
-| TV Arapuan | HTTP 404 | 2 |
-| TV Natal | sem resposta (tempo esgotado) | 20 |
-| TV Pantanal MS | HTTP 404 | 9 |
-| TV Sim Cachoeiro | HTTP 404 | 2 |
-| TV Sul Bahia | HTTP 404 | 2 |
+| TV Fronteira | HTTP 404 | 21 |
+| Blitstv | HTTP 403 | 24 |
+| Box Kids TV | conexão recusada | 11 |
+| Cultura Para | endereço não existe mais (DNS) | 24 |
+| Futura | conexão recusada | 11 |
+| Rede TV! Mais | HTTP 403 | 4 |
+| Retro Cartoon | HTTP 404 | 4 |
+| TV Brusque | HTTP 404 | 1 |
+| TV Natal | sem resposta (tempo esgotado) | 21 |
+| TV Pantanal MS | HTTP 404 | 10 |
+| TV Sim Cachoeiro | HTTP 404 | 3 |
 
 ## Retirados do catálogo
 
@@ -116,7 +112,6 @@
 | Fora Tedio TV | HTTP 404 | nunca |
 | TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
-| TV Brasil Oeste | HTTP 403 | 2026-12-03 10:18 UTC |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
 | Pluto TV Karaoke por Stingray | HTTP 404 | nunca |
 | Rede Globo | HTTP 403 | nunca |
