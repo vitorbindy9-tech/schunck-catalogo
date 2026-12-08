@@ -1,6 +1,6 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-07 21:56 UTC
+Última verificação: 2026-12-08 20:29 UTC
 
 | Resultado | Canais |
 | --- | ---: |
@@ -13,17 +13,17 @@
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Fronteira | HTTP 404 | 21 |
-| Blitstv | HTTP 403 | 24 |
-| Box Kids TV | conexão recusada | 11 |
-| Cultura Para | endereço não existe mais (DNS) | 24 |
-| Futura | conexão recusada | 11 |
-| Rede TV! Mais | HTTP 403 | 4 |
-| Retro Cartoon | HTTP 404 | 4 |
-| TV Brusque | HTTP 404 | 1 |
-| TV Natal | sem resposta (tempo esgotado) | 21 |
-| TV Pantanal MS | HTTP 404 | 10 |
-| TV Sim Cachoeiro | HTTP 404 | 3 |
+| TV Fronteira | HTTP 404 | 22 |
+| Blitstv | HTTP 403 | 25 |
+| Box Kids TV | conexão recusada | 12 |
+| Cultura Para | sem resposta (tempo esgotado) | 25 |
+| Futura | conexão recusada | 12 |
+| Retro Cartoon | HTTP 404 | 5 |
+| SBT Interior | HTTP 404 | 1 |
+| TV Litoral RN | HTTP 404 | 1 |
+| TV Natal | sem resposta (tempo esgotado) | 22 |
+| TV Pantanal MS | HTTP 404 | 11 |
+| TV Sim Cachoeiro | HTTP 404 | 4 |
 
 ## Retirados do catálogo
 
