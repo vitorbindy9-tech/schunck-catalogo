@@ -1,12 +1,12 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-13 00:11 UTC
+Última verificação: 2026-12-13 23:50 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
 | Publicados no catálogo | 286 |
-| Publicados, mas falhando (em observação) | 14 |
+| Publicados, mas falhando (em observação) | 16 |
 | Retirados após 3 dias seguidos de falha | 89 |
 
 ## Em observação
@@ -18,12 +18,14 @@
 | Box Kids TV | conexão recusada | 16 |
 | Cultura Para | sem resposta (tempo esgotado) | 29 |
 | Futura | conexão recusada | 16 |
-| O Dia TV | HTTP 404 | 1 |
 | Retro Cartoon | HTTP 404 | 9 |
+| SBT Interior | HTTP 404 | 1 |
 | TV Arapuan | HTTP 404 | 3 |
 | TV Brasil Oeste | HTTP 403 | 1 |
+| TV Guara | HTTP 404 | 1 |
 | TV Natal | sem resposta (tempo esgotado) | 26 |
 | TV Pantanal MS | HTTP 404 | 15 |
+| TV Show Fortaleza | HTTP 403 | 1 |
 | TV Sim Cachoeiro | HTTP 404 | 8 |
 | TV Vicosa | HTTP 404 | 1 |
 | TV A Crítica | HTTP 404 | 2 |
