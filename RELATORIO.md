@@ -1,34 +1,25 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-13 23:50 UTC
+Última verificação: 2026-12-15 05:14 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 286 |
-| Publicados, mas falhando (em observação) | 16 |
-| Retirados após 3 dias seguidos de falha | 89 |
+| Publicados no catálogo | 277 |
+| Publicados, mas falhando (em observação) | 7 |
+| Retirados após 3 dias seguidos de falha | 98 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Fronteira | HTTP 404 | 26 |
-| Blitstv | HTTP 403 | 29 |
-| Box Kids TV | conexão recusada | 16 |
-| Cultura Para | sem resposta (tempo esgotado) | 29 |
-| Futura | conexão recusada | 16 |
-| Retro Cartoon | HTTP 404 | 9 |
-| SBT Interior | HTTP 404 | 1 |
-| TV Arapuan | HTTP 404 | 3 |
-| TV Brasil Oeste | HTTP 403 | 1 |
-| TV Guara | HTTP 404 | 1 |
-| TV Natal | sem resposta (tempo esgotado) | 26 |
-| TV Pantanal MS | HTTP 404 | 15 |
-| TV Show Fortaleza | HTTP 403 | 1 |
-| TV Sim Cachoeiro | HTTP 404 | 8 |
-| TV Vicosa | HTTP 404 | 1 |
-| TV A Crítica | HTTP 404 | 2 |
+| +MaisUm | HTTP 500 | 1 |
+| Canal 25 Jundiai | HTTP 404 | 1 |
+| SBT Interior | HTTP 404 | 2 |
+| TV Brasil Oeste | HTTP 403 | 2 |
+| TV Guara | HTTP 404 | 2 |
+| TV Show Fortaleza | HTTP 403 | 2 |
+| TV Sul Bahia | HTTP 404 | 1 |
 
 ## Retirados do catálogo
 
@@ -112,12 +103,21 @@
 | A Fazenda 18 5 | HTTP 403 | nunca |
 | GloboNews | endereço não existe mais (DNS) | nunca |
 | Santa Cecilia TV | sem resposta (tempo esgotado) | nunca |
+| TV Fronteira | endereço não existe mais (DNS) | 2026-11-15 15:41 UTC |
 | TV Globo São Paulo | HTTP 403 | nunca |
+| Blitstv | HTTP 403 | nunca |
+| Box Kids TV | conexão recusada | 2026-11-25 18:39 UTC |
+| Cultura Para | sem resposta (tempo esgotado) | nunca |
 | EUTV | HTTP 403 | nunca |
 | Fora Tedio TV | HTTP 404 | nunca |
+| Futura | conexão recusada | 2026-11-25 18:39 UTC |
+| Retro Cartoon | HTTP 404 | 2026-12-03 10:18 UTC |
 | TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
+| TV Natal | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
+| TV Pantanal MS | HTTP 404 | 2026-11-26 18:27 UTC |
+| TV Sim Cachoeiro | HTTP 404 | 2026-12-04 17:02 UTC |
 | Pluto TV Karaoke por Stingray | HTTP 404 | nunca |
 | Rede Globo | HTTP 403 | nunca |
 | Anime Channel TV | HTTP 404 | 2026-11-27 18:13 UTC |
