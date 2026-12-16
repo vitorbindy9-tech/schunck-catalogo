@@ -1,19 +1,21 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-16 03:45 UTC
+Última verificação: 2026-12-16 18:57 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
 | Publicados no catálogo | 276 |
-| Publicados, mas falhando (em observação) | 1 |
+| Publicados, mas falhando (em observação) | 3 |
 | Retirados após 3 dias seguidos de falha | 99 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
+| Plena TV | HTTP 404 | 1 |
 | TV Arapuan | HTTP 404 | 1 |
+| TV Litoral RN | HTTP 404 | 1 |
 
 ## Retirados do catálogo
 
