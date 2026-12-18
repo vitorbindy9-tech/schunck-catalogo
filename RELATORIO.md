@@ -1,22 +1,20 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-17 15:07 UTC
+Última verificação: 2026-12-18 15:03 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 276 |
-| Publicados, mas falhando (em observação) | 4 |
-| Retirados após 3 dias seguidos de falha | 99 |
+| Publicados no catálogo | 275 |
+| Publicados, mas falhando (em observação) | 2 |
+| Retirados após 3 dias seguidos de falha | 100 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| Petlovers TV | HTTP 404 | 1 |
-| Plena TV | HTTP 404 | 2 |
-| TV Brasil Oeste | HTTP 403 | 1 |
-| TV Litoral RN | HTTP 404 | 2 |
+| TV Brasil Oeste | HTTP 403 | 2 |
+| TV Brusque | HTTP 404 | 1 |
 
 ## Retirados do catálogo
 
@@ -112,6 +110,7 @@
 | TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
+| TV Litoral RN | HTTP 404 | 2026-12-16 03:45 UTC |
 | TV Natal | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
 | TV Pantanal MS | HTTP 404 | 2026-11-26 18:27 UTC |
 | TV Show Fortaleza | HTTP 403 | 2026-12-13 00:11 UTC |
