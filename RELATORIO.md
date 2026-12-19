@@ -1,20 +1,19 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-18 15:03 UTC
+Última verificação: 2026-12-19 14:14 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
 | Publicados no catálogo | 275 |
-| Publicados, mas falhando (em observação) | 2 |
+| Publicados, mas falhando (em observação) | 1 |
 | Retirados após 3 dias seguidos de falha | 100 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Brasil Oeste | HTTP 403 | 2 |
-| TV Brusque | HTTP 404 | 1 |
+| TV Sul Bahia | HTTP 404 | 1 |
 
 ## Retirados do catálogo
 
