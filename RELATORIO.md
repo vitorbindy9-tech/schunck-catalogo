@@ -1,22 +1,19 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-20 14:35 UTC
+Última verificação: 2026-12-21 17:56 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
 | Publicados no catálogo | 275 |
-| Publicados, mas falhando (em observação) | 4 |
+| Publicados, mas falhando (em observação) | 1 |
 | Retirados após 3 dias seguidos de falha | 100 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| Plena TV | HTTP 404 | 1 |
-| TV Arapuan | HTTP 404 | 1 |
-| TV GRANDE NATAL HDTV BRASIL | HTTP 404 | 1 |
-| TV Sul Bahia | HTTP 404 | 2 |
+| TV Brasil Oeste | HTTP 403 | 1 |
 
 ## Retirados do catálogo
 
