@@ -1,19 +1,25 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-21 17:56 UTC
+Última verificação: 2026-12-22 15:54 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 275 |
-| Publicados, mas falhando (em observação) | 1 |
-| Retirados após 3 dias seguidos de falha | 100 |
+| Publicados no catálogo | 276 |
+| Publicados, mas falhando (em observação) | 7 |
+| Retirados após 3 dias seguidos de falha | 99 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Brasil Oeste | HTTP 403 | 1 |
+| +MaisUm | HTTP 404 | 1 |
+| CazeTV | HTTP 403 | 37 |
+| CNN Brasil | sem resposta (tempo esgotado) | 36 |
+| TV Brasil Oeste | HTTP 403 | 2 |
+| TV Padre Cicero | HTTP 404 | 1 |
+| CNN Brasil Money | HTTP 403 | 1 |
+| MovieSphere Brazil | HTTP 403 | 1 |
 
 ## Retirados do catálogo
 
@@ -112,7 +118,6 @@
 | TV Litoral RN | HTTP 404 | 2026-12-16 03:45 UTC |
 | TV Natal | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
 | TV Pantanal MS | HTTP 404 | 2026-11-26 18:27 UTC |
-| TV Show Fortaleza | HTTP 403 | 2026-12-13 00:11 UTC |
 | TV Sim Cachoeiro | HTTP 404 | 2026-12-04 17:02 UTC |
 | Pluto TV Karaoke por Stingray | HTTP 404 | nunca |
 | Rede Globo | HTTP 403 | nunca |
