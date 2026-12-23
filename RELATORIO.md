@@ -1,25 +1,20 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-22 15:54 UTC
+Última verificação: 2026-12-23 15:49 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 276 |
-| Publicados, mas falhando (em observação) | 7 |
-| Retirados após 3 dias seguidos de falha | 99 |
+| Publicados no catálogo | 275 |
+| Publicados, mas falhando (em observação) | 2 |
+| Retirados após 3 dias seguidos de falha | 100 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| +MaisUm | HTTP 404 | 1 |
-| CazeTV | HTTP 403 | 37 |
-| CNN Brasil | sem resposta (tempo esgotado) | 36 |
-| TV Brasil Oeste | HTTP 403 | 2 |
-| TV Padre Cicero | HTTP 404 | 1 |
-| CNN Brasil Money | HTTP 403 | 1 |
-| MovieSphere Brazil | HTTP 403 | 1 |
+| TV Guarapari | sem resposta (tempo esgotado) | 1 |
+| TV Vicosa | HTTP 404 | 1 |
 
 ## Retirados do catálogo
 
@@ -112,8 +107,9 @@
 | Fora Tedio TV | HTTP 404 | nunca |
 | Futura | conexão recusada | 2026-11-25 18:39 UTC |
 | Retro Cartoon | HTTP 404 | 2026-12-03 10:18 UTC |
-| TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
+| TV Bahia | sem resposta (tempo esgotado) | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
+| TV Brasil Oeste | HTTP 403 | 2026-12-20 14:35 UTC |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
 | TV Litoral RN | HTTP 404 | 2026-12-16 03:45 UTC |
 | TV Natal | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
