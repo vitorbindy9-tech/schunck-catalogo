@@ -1,6 +1,6 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-23 15:49 UTC
+Última verificação: 2026-12-24 15:43 UTC
 
 | Resultado | Canais |
 | --- | ---: |
@@ -13,8 +13,8 @@
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TV Guarapari | sem resposta (tempo esgotado) | 1 |
-| TV Vicosa | HTTP 404 | 1 |
+| Canal 25 Jundiai | HTTP 404 | 1 |
+| TV Vicosa | HTTP 404 | 2 |
 
 ## Retirados do catálogo
 
@@ -106,8 +106,8 @@
 | EUTV | HTTP 403 | nunca |
 | Fora Tedio TV | HTTP 404 | nunca |
 | Futura | conexão recusada | 2026-11-25 18:39 UTC |
-| Retro Cartoon | HTTP 404 | 2026-12-03 10:18 UTC |
-| TV Bahia | sem resposta (tempo esgotado) | 2026-11-29 16:57 UTC |
+| Retro Cartoon | conexão recusada | 2026-12-03 10:18 UTC |
+| TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
 | TV Brasil Oeste | HTTP 403 | 2026-12-20 14:35 UTC |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
