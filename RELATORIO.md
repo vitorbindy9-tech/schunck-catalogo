@@ -1,20 +1,21 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-24 15:43 UTC
+Última verificação: 2026-12-25 15:45 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
 | Publicados no catálogo | 275 |
-| Publicados, mas falhando (em observação) | 2 |
+| Publicados, mas falhando (em observação) | 3 |
 | Retirados após 3 dias seguidos de falha | 100 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| Canal 25 Jundiai | HTTP 404 | 1 |
-| TV Vicosa | HTTP 404 | 2 |
+| Canal 25 Jundiai | HTTP 404 | 2 |
+| TV Arapuan | HTTP 404 | 1 |
+| Rede Crianças | HTTP 404 | 1 |
 
 ## Retirados do catálogo
 
@@ -109,12 +110,12 @@
 | Retro Cartoon | conexão recusada | 2026-12-03 10:18 UTC |
 | TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
-| TV Brasil Oeste | HTTP 403 | 2026-12-20 14:35 UTC |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
 | TV Litoral RN | HTTP 404 | 2026-12-16 03:45 UTC |
 | TV Natal | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
 | TV Pantanal MS | HTTP 404 | 2026-11-26 18:27 UTC |
 | TV Sim Cachoeiro | HTTP 404 | 2026-12-04 17:02 UTC |
+| TV Vicosa | HTTP 404 | 2026-12-22 15:54 UTC |
 | Pluto TV Karaoke por Stingray | HTTP 404 | nunca |
 | Rede Globo | HTTP 403 | nunca |
 | Anime Channel TV | HTTP 404 | 2026-11-27 18:13 UTC |
