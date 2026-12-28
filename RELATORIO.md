@@ -1,21 +1,13 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-27 15:23 UTC
+Última verificação: 2026-12-28 19:07 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 274 |
-| Publicados, mas falhando (em observação) | 3 |
-| Retirados após 3 dias seguidos de falha | 101 |
-
-## Em observação
-
-| Canal | Motivo | Dias com falha |
-| --- | --- | ---: |
-| TV Guara | HTTP 404 | 1 |
-| TV Sul Bahia | HTTP 404 | 2 |
-| TV Zoom | HTTP 404 | 2 |
+| Publicados no catálogo | 276 |
+| Publicados, mas falhando (em observação) | 0 |
+| Retirados após 3 dias seguidos de falha | 99 |
 
 ## Retirados do catálogo
 
@@ -108,7 +100,6 @@
 | Fora Tedio TV | HTTP 404 | nunca |
 | Futura | conexão recusada | 2026-11-25 18:39 UTC |
 | Retro Cartoon | conexão recusada | 2026-12-03 10:18 UTC |
-| TV Arapuan | HTTP 404 | 2026-12-24 15:43 UTC |
 | TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
@@ -119,6 +110,5 @@
 | Pluto TV Karaoke por Stingray | HTTP 404 | nunca |
 | Rede Globo | HTTP 403 | nunca |
 | Anime Channel TV | HTTP 404 | 2026-11-27 18:13 UTC |
-| Rede Crianças | HTTP 404 | 2026-12-24 15:43 UTC |
 | Sony One Classics | endereço não existe mais (DNS) | 2026-12-02 05:50 UTC |
 | TV Clássicos | HTTP 404 | 2026-11-27 18:13 UTC |
