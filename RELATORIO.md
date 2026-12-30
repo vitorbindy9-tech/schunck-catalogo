@@ -1,106 +1,111 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-29 16:34 UTC
+Última verificação: 2026-12-30 17:05 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
 | Publicados no catálogo | 276 |
-| Publicados, mas falhando (em observação) | 88 |
+| Publicados, mas falhando (em observação) | 93 |
 | Retirados após 3 dias seguidos de falha | 99 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| TCM 10 HD | sem resposta (tempo esgotado) | 1 |
-| Jornada nas Estrelas: Deep Space Nine | HTTP 429 | 1 |
-| Jornada nas Estrelas: Voyager | HTTP 429 | 1 |
-| Kenan & Kel BR | HTTP 429 | 1 |
-| MacGyver (United States) | HTTP 429 | 1 |
-| MTV Are you the One? | HTTP 429 | 1 |
-| MTV Biggest Pop BR | HTTP 429 | 1 |
-| MTV Catfish (United States) BR | HTTP 429 | 1 |
-| MTV Classic BR | HTTP 429 | 1 |
-| MTV Com o Ex | HTTP 429 | 1 |
-| MTV Dating (United States) | HTTP 429 | 1 |
-| MTV Drag | HTTP 429 | 1 |
-| MTV Jovens e Maes | HTTP 429 | 1 |
-| MTV Pluto TV BR | HTTP 429 | 1 |
-| MTV Reality (United States) | HTTP 429 | 1 |
-| MTV Rocks | HTTP 429 | 1 |
-| MTV Shore | HTTP 429 | 1 |
-| Naruto Brazil | HTTP 429 | 1 |
-| NCIS (United States) | HTTP 429 | 1 |
-| Nick Jr. Club (United States) BR | HTTP 429 | 1 |
-| Nickelodeon Classico | HTTP 429 | 1 |
-| Nickelodeon Teen | HTTP 429 | 1 |
-| Nickelodeon Toons | HTTP 429 | 1 |
-| Numbers (United States) | HTTP 429 | 1 |
-| O Encantador de Caes | HTTP 429 | 1 |
-| O Reino Infantil | HTTP 429 | 1 |
-| Oggy e as Baratas Tontas | HTTP 429 | 1 |
-| One Piece BR | HTTP 429 | 1 |
-| Pluto TV Aliens | HTTP 429 | 1 |
-| Pluto TV Animais | HTTP 429 | 1 |
-| Pluto TV Anime Acao | HTTP 429 | 1 |
-| Pluto TV Anime BR | HTTP 429 | 1 |
-| Pluto TV Bang Bang | HTTP 429 | 1 |
-| Pluto TV Canal UOL | HTTP 429 | 1 |
-| Pluto TV Cine Classicos | HTTP 429 | 1 |
-| Pluto TV Cine Comedia (United States) BR | HTTP 429 | 1 |
-| Pluto TV Cine Comedia Romantica | HTTP 429 | 1 |
-| Pluto TV Cine Crime | HTTP 429 | 1 |
-| Pluto TV Cine Drama | HTTP 429 | 1 |
-| Pluto TV Cine Familia | HTTP 429 | 1 |
-| Pluto TV Cine Inspiracao | HTTP 429 | 1 |
-| Pluto TV Cine Romance | HTTP 429 | 1 |
-| Pluto TV Cine Sucessos | HTTP 429 | 1 |
-| Pluto TV Cozinha | HTTP 429 | 1 |
-| Pluto TV Desenhos Classicos | HTTP 429 | 1 |
-| Pluto TV Esportes | HTTP 429 | 1 |
-| Pluto TV Ficcao Cientifica | HTTP 429 | 1 |
-| Pluto TV Filmes Acao | HTTP 429 | 1 |
-| Pluto TV Filmes Aventura | HTTP 429 | 1 |
-| Pluto TV Filmes de Luta | HTTP 429 | 1 |
-| Pluto TV Filmes Nacionais | HTTP 429 | 1 |
-| Pluto TV Historia (United States) | HTTP 429 | 1 |
-| Pluto TV Investigacao | HTTP 429 | 1 |
-| Pluto TV Junior | HTTP 429 | 1 |
-| Pluto TV KFOOD | HTTP 429 | 1 |
-| Pluto TV Kids | HTTP 429 | 1 |
-| Pluto TV Kids Club | HTTP 429 | 1 |
-| Pluto TV Misterios | HTTP 429 | 1 |
-| Pluto TV Natureza | HTTP 429 | 1 |
-| Pluto TV Negocio Fechado | HTTP 429 | 1 |
-| Pluto TV Netmovies | HTTP 429 | 1 |
-| Pluto TV Novelas BR | HTTP 429 | 1 |
-| Pluto TV Paisagens por Stingray | HTTP 429 | 1 |
-| Pluto TV Policial | HTTP 429 | 1 |
-| Pluto TV Record News | HTTP 429 | 1 |
-| Pluto TV Retro | HTTP 429 | 1 |
-| Pluto TV Series Acao | HTTP 429 | 1 |
-| Pluto TV Series Comedia | HTTP 429 | 1 |
-| Pluto TV Series Criminais | HTTP 429 | 1 |
-| Pluto TV Series Drama | HTTP 429 | 1 |
-| Pluto TV Series Novelescas | HTTP 429 | 1 |
-| Pluto TV Series Sci-Fi | HTTP 429 | 1 |
-| Pluto TV Shows por Stingray | HTTP 429 | 1 |
-| Pluto TV Terror Trash | HTTP 429 | 1 |
-| Pluto TV Turbo | HTTP 429 | 1 |
-| Pluto TV Viagens | HTTP 429 | 1 |
-| Pluto TV Vida Real | HTTP 429 | 1 |
-| Pronto-socorro: Historias De Emergencia | HTTP 429 | 1 |
-| Smithsonian Channel Pluto TV | HTTP 429 | 1 |
-| South Park: Colecao Cartman | HTTP 429 | 1 |
-| South Park: Colecao Kenny | HTTP 429 | 1 |
-| South Park: Colecao Kyle | HTTP 429 | 1 |
-| South Park: Colecao Stan | HTTP 429 | 1 |
-| Star Trek | HTTP 429 | 1 |
-| Tastemade Brasil | HTTP 429 | 1 |
-| The Pet Collective Brazil | HTTP 429 | 1 |
-| Tokusato | HTTP 429 | 1 |
-| Turma da Monica | HTTP 429 | 1 |
+| Fonte TV | HTTP 404 | 1 |
+| TCM 10 HD | sem resposta (tempo esgotado) | 2 |
+| TV Brasil Oeste | HTTP 403 | 1 |
+| TV Mais Marica | HTTP 404 | 1 |
+| CSI: Miami BR | HTTP 429 | 1 |
+| Detetives Medicos | HTTP 429 | 1 |
+| Diff'rent Strokes Arnold | HTTP 429 | 1 |
+| FailArmy Brazil | HTTP 429 | 1 |
+| Filmes Suspense | HTTP 429 | 1 |
+| iCarly (United States) | HTTP 429 | 1 |
+| Jornada nas Estrelas: A Nova Geracao | HTTP 429 | 1 |
+| Jornada nas Estrelas: Deep Space Nine | HTTP 429 | 2 |
+| MTV Biggest Pop BR | HTTP 429 | 2 |
+| MTV Classic BR | HTTP 429 | 2 |
+| MTV Com o Ex | HTTP 429 | 2 |
+| MTV Dating (United States) | HTTP 429 | 2 |
+| MTV Drag | HTTP 429 | 2 |
+| MTV Jovens e Maes | HTTP 429 | 2 |
+| MTV Pluto TV BR | HTTP 429 | 2 |
+| MTV Reality (United States) | HTTP 429 | 2 |
+| MTV Rocks | HTTP 429 | 2 |
+| MTV Shore | HTTP 429 | 2 |
+| Naruto Brazil | HTTP 429 | 2 |
+| NCIS (United States) | HTTP 429 | 2 |
+| Nick Jr. Club (United States) BR | HTTP 429 | 2 |
+| Nickelodeon Classico | HTTP 429 | 2 |
+| Nickelodeon Teen | HTTP 429 | 2 |
+| Nickelodeon Toons | HTTP 429 | 2 |
+| Numbers (United States) | HTTP 429 | 2 |
+| O Encantador de Caes | HTTP 429 | 2 |
+| O Reino Infantil | HTTP 429 | 2 |
+| Oggy e as Baratas Tontas | HTTP 429 | 2 |
+| One Piece BR | HTTP 429 | 2 |
+| Pluto TV Aliens | HTTP 429 | 2 |
+| Pluto TV Animais | HTTP 429 | 2 |
+| Pluto TV Anime Acao | HTTP 429 | 2 |
+| Pluto TV Anime BR | HTTP 429 | 2 |
+| Pluto TV Bang Bang | HTTP 429 | 2 |
+| Pluto TV Canal UOL | HTTP 429 | 2 |
+| Pluto TV Cine Classicos | HTTP 429 | 2 |
+| Pluto TV Cine Comedia (United States) BR | HTTP 429 | 2 |
+| Pluto TV Cine Comedia Romantica | HTTP 429 | 2 |
+| Pluto TV Cine Crime | HTTP 429 | 2 |
+| Pluto TV Cine Drama | HTTP 429 | 2 |
+| Pluto TV Cine Familia | HTTP 429 | 2 |
+| Pluto TV Cine Inspiracao | HTTP 429 | 2 |
+| Pluto TV Cine Romance | HTTP 429 | 2 |
+| Pluto TV Cine Sucessos | HTTP 429 | 2 |
+| Pluto TV Cozinha | HTTP 429 | 2 |
+| Pluto TV Desenhos Classicos | HTTP 429 | 2 |
+| Pluto TV Esportes | HTTP 429 | 2 |
+| Pluto TV Ficcao Cientifica | HTTP 429 | 2 |
+| Pluto TV Filmes Acao | HTTP 429 | 2 |
+| Pluto TV Filmes Aventura | HTTP 429 | 2 |
+| Pluto TV Filmes de Luta | HTTP 429 | 2 |
+| Pluto TV Filmes Nacionais | HTTP 429 | 2 |
+| Pluto TV Historia (United States) | HTTP 429 | 2 |
+| Pluto TV Investigacao | HTTP 429 | 2 |
+| Pluto TV Junior | HTTP 429 | 2 |
+| Pluto TV KFOOD | HTTP 429 | 2 |
+| Pluto TV Kids | HTTP 429 | 2 |
+| Pluto TV Kids Club | HTTP 429 | 2 |
+| Pluto TV Misterios | HTTP 429 | 2 |
+| Pluto TV Natureza | HTTP 429 | 2 |
+| Pluto TV Negocio Fechado | HTTP 429 | 2 |
+| Pluto TV Netmovies | HTTP 429 | 2 |
+| Pluto TV Novelas BR | HTTP 429 | 2 |
+| Pluto TV Paisagens por Stingray | HTTP 429 | 2 |
+| Pluto TV Policial | HTTP 429 | 2 |
+| Pluto TV Record News | HTTP 429 | 2 |
+| Pluto TV Retro | HTTP 429 | 2 |
+| Pluto TV Series Acao | HTTP 429 | 2 |
+| Pluto TV Series Comedia | HTTP 429 | 2 |
+| Pluto TV Series Criminais | HTTP 429 | 2 |
+| Pluto TV Series Drama | HTTP 429 | 2 |
+| Pluto TV Series Novelescas | HTTP 429 | 2 |
+| Pluto TV Series Sci-Fi | HTTP 429 | 2 |
+| Pluto TV Shows por Stingray | HTTP 429 | 2 |
+| Pluto TV Terror Trash | HTTP 429 | 2 |
+| Pluto TV Turbo | HTTP 429 | 2 |
+| Pluto TV Viagens | HTTP 429 | 2 |
+| Pluto TV Vida Real | HTTP 429 | 2 |
+| Pronto-socorro: Historias De Emergencia | HTTP 429 | 2 |
+| Smithsonian Channel Pluto TV | HTTP 429 | 2 |
+| South Park: Colecao Cartman | HTTP 429 | 2 |
+| South Park: Colecao Kenny | HTTP 429 | 2 |
+| South Park: Colecao Kyle | HTTP 429 | 2 |
+| South Park: Colecao Stan | HTTP 429 | 2 |
+| Star Trek | HTTP 429 | 2 |
+| Tastemade Brasil | HTTP 429 | 2 |
+| The Pet Collective Brazil | HTTP 429 | 2 |
+| Tokusato | HTTP 429 | 2 |
+| Turma da Monica | HTTP 429 | 2 |
 
 ## Retirados do catálogo
 
@@ -192,7 +197,7 @@
 | EUTV | HTTP 403 | nunca |
 | Fora Tedio TV | HTTP 404 | nunca |
 | Futura | conexão recusada | 2026-11-25 18:39 UTC |
-| Retro Cartoon | HTTP 404 | 2026-12-03 10:18 UTC |
+| Retro Cartoon | conexão recusada | 2026-12-03 10:18 UTC |
 | TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
