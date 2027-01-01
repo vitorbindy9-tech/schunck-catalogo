@@ -1,32 +1,30 @@
 # Verificação do catálogo
 
-Última verificação: 2026-12-31 16:27 UTC
+Última verificação: 2027-01-01 16:44 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 194 |
-| Publicados, mas falhando (em observação) | 14 |
-| Retirados após 3 dias seguidos de falha | 181 |
+| Publicados no catálogo | 187 |
+| Publicados, mas falhando (em observação) | 12 |
+| Retirados após 3 dias seguidos de falha | 188 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| Canal 25 Jundiai | HTTP 404 | 1 |
-| TV Brasil Oeste | HTTP 403 | 2 |
-| TV Sul Bahia | HTTP 404 | 1 |
-| Detetives Medicos | HTTP 429 | 2 |
-| Diff'rent Strokes Arnold | HTTP 429 | 2 |
-| FailArmy Brazil | HTTP 429 | 2 |
-| Filmes Suspense | HTTP 429 | 2 |
-| iCarly (United States) | HTTP 429 | 2 |
-| Jornada nas Estrelas: A Nova Geracao | HTTP 429 | 2 |
-| Jornada nas Estrelas: Voyager | HTTP 429 | 1 |
-| Kenan & Kel BR | HTTP 429 | 1 |
-| MacGyver (United States) | HTTP 429 | 1 |
-| MTV Are you the One? | HTTP 429 | 1 |
-| MTV Catfish (United States) BR | HTTP 429 | 1 |
+| Canal 25 Jundiai | HTTP 404 | 2 |
+| TV Brusque | HTTP 404 | 1 |
+| TV Sul Bahia | HTTP 404 | 2 |
+| Cine Terror BR | HTTP 429 | 1 |
+| Comedy Central Pluto TV BR | HTTP 429 | 1 |
+| Comedy Central South Park | HTTP 429 | 1 |
+| CSI: Miami BR | HTTP 429 | 1 |
+| Jornada nas Estrelas: Voyager | HTTP 429 | 2 |
+| Kenan & Kel BR | HTTP 429 | 2 |
+| MacGyver (United States) | HTTP 429 | 2 |
+| MTV Are you the One? | HTTP 429 | 2 |
+| MTV Catfish (United States) BR | HTTP 429 | 2 |
 
 ## Retirados do catálogo
 
@@ -118,14 +116,21 @@
 | EUTV | HTTP 403 | nunca |
 | Fora Tedio TV | HTTP 404 | nunca |
 | Futura | conexão recusada | 2026-11-25 18:39 UTC |
-| Retro Cartoon | sem resposta (tempo esgotado) | 2026-12-03 10:18 UTC |
+| Retro Cartoon | HTTP 404 | 2026-12-03 10:18 UTC |
 | TV Bahia | lista HLS vazia | 2026-11-29 16:57 UTC |
 | TV Birigui | sem resposta (tempo esgotado) | nunca |
+| TV Brasil Oeste | HTTP 403 | 2026-12-29 16:34 UTC |
 | TV Destak | sem resposta (tempo esgotado) | nunca |
 | TV Litoral RN | HTTP 404 | 2026-12-16 03:45 UTC |
 | TV Natal | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
 | TV Pantanal MS | HTTP 404 | 2026-11-26 18:27 UTC |
 | TV Sim Cachoeiro | HTTP 404 | 2026-12-04 17:02 UTC |
+| Detetives Medicos | HTTP 429 | 2026-12-29 16:34 UTC |
+| Diff'rent Strokes Arnold | HTTP 429 | 2026-12-29 16:34 UTC |
+| FailArmy Brazil | HTTP 429 | 2026-12-29 16:34 UTC |
+| Filmes Suspense | HTTP 429 | 2026-12-29 16:34 UTC |
+| iCarly (United States) | HTTP 429 | 2026-12-29 16:34 UTC |
+| Jornada nas Estrelas: A Nova Geracao | HTTP 429 | 2026-12-29 16:34 UTC |
 | Jornada nas Estrelas: Deep Space Nine | HTTP 429 | 2026-12-28 19:07 UTC |
 | MTV Biggest Pop BR | HTTP 429 | 2026-12-28 19:07 UTC |
 | MTV Classic BR | HTTP 429 | 2026-12-28 19:07 UTC |
