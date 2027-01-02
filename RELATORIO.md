@@ -1,30 +1,31 @@
 # Verificação do catálogo
 
-Última verificação: 2027-01-01 16:44 UTC
+Última verificação: 2027-01-02 15:23 UTC
 
 | Resultado | Canais |
 | --- | ---: |
 | Na lista de origem | 375 |
-| Publicados no catálogo | 187 |
-| Publicados, mas falhando (em observação) | 12 |
-| Retirados após 3 dias seguidos de falha | 188 |
+| Publicados no catálogo | 180 |
+| Publicados, mas falhando (em observação) | 13 |
+| Retirados após 3 dias seguidos de falha | 195 |
 
 ## Em observação
 
 | Canal | Motivo | Dias com falha |
 | --- | --- | ---: |
-| Canal 25 Jundiai | HTTP 404 | 2 |
-| TV Brusque | HTTP 404 | 1 |
-| TV Sul Bahia | HTTP 404 | 2 |
-| Cine Terror BR | HTTP 429 | 1 |
-| Comedy Central Pluto TV BR | HTTP 429 | 1 |
-| Comedy Central South Park | HTTP 429 | 1 |
-| CSI: Miami BR | HTTP 429 | 1 |
-| Jornada nas Estrelas: Voyager | HTTP 429 | 2 |
-| Kenan & Kel BR | HTTP 429 | 2 |
-| MacGyver (United States) | HTTP 429 | 2 |
-| MTV Are you the One? | HTTP 429 | 2 |
-| MTV Catfish (United States) BR | HTTP 429 | 2 |
+| BAND SPORTS HD | endereço não existe mais (DNS) | 47 |
+| Woohoo | sem resposta (tempo esgotado) | 1 |
+| Fish TV | sem resposta (tempo esgotado) | 1 |
+| AXN | endereço não existe mais (DNS) | 47 |
+| Sony Channel | endereço não existe mais (DNS) | 47 |
+| SONY Movies | sem resposta (tempo esgotado) | 1 |
+| History | endereço não existe mais (DNS) | 47 |
+| Tooncast | endereço não existe mais (DNS) | 47 |
+| Arte 1 | sem resposta (tempo esgotado) | 1 |
+| Band News | endereço não existe mais (DNS) | 47 |
+| AgroMais | sem resposta (tempo esgotado) | 48 |
+| TV Padre Cicero | HTTP 404 | 1 |
+| CSI: Miami BR | HTTP 429 | 2 |
 
 ## Retirados do catálogo
 
@@ -112,6 +113,7 @@
 | TV Globo São Paulo | HTTP 403 | nunca |
 | Blitstv | HTTP 403 | nunca |
 | Box Kids TV | conexão recusada | 2026-11-25 18:39 UTC |
+| Canal 25 Jundiai | HTTP 404 | 2026-12-30 17:05 UTC |
 | Cultura Para | sem resposta (tempo esgotado) | nunca |
 | EUTV | HTTP 403 | nunca |
 | Fora Tedio TV | HTTP 404 | nunca |
@@ -125,6 +127,7 @@
 | TV Natal | sem resposta (tempo esgotado) | 2026-11-15 15:41 UTC |
 | TV Pantanal MS | HTTP 404 | 2026-11-26 18:27 UTC |
 | TV Sim Cachoeiro | HTTP 404 | 2026-12-04 17:02 UTC |
+| TV Sul Bahia | HTTP 404 | 2026-12-30 17:05 UTC |
 | Detetives Medicos | HTTP 429 | 2026-12-29 16:34 UTC |
 | Diff'rent Strokes Arnold | HTTP 429 | 2026-12-29 16:34 UTC |
 | FailArmy Brazil | HTTP 429 | 2026-12-29 16:34 UTC |
@@ -132,7 +135,12 @@
 | iCarly (United States) | HTTP 429 | 2026-12-29 16:34 UTC |
 | Jornada nas Estrelas: A Nova Geracao | HTTP 429 | 2026-12-29 16:34 UTC |
 | Jornada nas Estrelas: Deep Space Nine | HTTP 429 | 2026-12-28 19:07 UTC |
+| Jornada nas Estrelas: Voyager | HTTP 429 | 2026-12-30 17:05 UTC |
+| Kenan & Kel BR | HTTP 429 | 2026-12-30 17:05 UTC |
+| MacGyver (United States) | HTTP 429 | 2026-12-30 17:05 UTC |
+| MTV Are you the One? | HTTP 429 | 2026-12-30 17:05 UTC |
 | MTV Biggest Pop BR | HTTP 429 | 2026-12-28 19:07 UTC |
+| MTV Catfish (United States) BR | HTTP 429 | 2026-12-30 17:05 UTC |
 | MTV Classic BR | HTTP 429 | 2026-12-28 19:07 UTC |
 | MTV Com o Ex | HTTP 429 | 2026-12-28 19:07 UTC |
 | MTV Dating (United States) | HTTP 429 | 2026-12-28 19:07 UTC |
